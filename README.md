@@ -32,7 +32,9 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 
 ### Latest on YouTube
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/8fB-mhdefJI"><img width="140px" src="https://i.ytimg.com/vi/8fB-mhdefJI/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=wdheRvkIQSM"><img width="140px" src="https://i.ytimg.com/vi/wdheRvkIQSM/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wdheRvkIQSM">S1 E7 - The Reverse | Reverse String; Reverse Array; Valid Palindrome | DSA Case File</a><br/>Dec 10, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/8fB-mhdefJI"><img width="140px" src="https://i.ytimg.com/vi/8fB-mhdefJI/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/8fB-mhdefJI">ये है IIT KGP के ₹9 करोड़ पैकेज का सच 🤯🔥 #iit #placement #reality</a><br/>Dec 7, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/jAScjBP_eZ0"><img width="140px" src="https://i.ytimg.com/vi/jAScjBP_eZ0/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/jAScjBP_eZ0">AI इतना confidently गलत क्यों है?</a><br/>Nov 27, 2026</td></tr></table>
@@ -40,8 +42,6 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 <td><a href="https://www.youtube.com/shorts/yfexOSFb70s">क्या आपके प्रोजेक्ट को सच में AI चाहिए?</a><br/>Nov 25, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/pkqVlqgv2Go"><img width="140px" src="https://i.ytimg.com/vi/pkqVlqgv2Go/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/pkqVlqgv2Go">What happend when Microsoft down. #tech #outage #microsoft</a><br/>Nov 14, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/1kLf3HEP-mw"><img width="140px" src="https://i.ytimg.com/vi/1kLf3HEP-mw/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/1kLf3HEP-mw">Phone Mein 5G Hai, Phir Bhi Internet Slow Kyun Hai? 📶</a><br/>Nov 7, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ⭐ If a repo helps you learn, star it and open an issue with questions — I read them.
