@@ -32,7 +32,9 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 
 ### Latest on YouTube
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/TpArg94xTaw"><img width="140px" src="https://i.ytimg.com/vi/TpArg94xTaw/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=pJf54JSgIs0"><img width="140px" src="https://i.ytimg.com/vi/pJf54JSgIs0/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pJf54JSgIs0">S1 E8 - The Two-End Investigation | Two Sum II using  Two Pointers | DSA Case file</a><br/>Dec 13, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/TpArg94xTaw"><img width="140px" src="https://i.ytimg.com/vi/TpArg94xTaw/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/TpArg94xTaw">HOW TO GET 9 CR PACKAGE????</a><br/>Dec 12, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=wdheRvkIQSM"><img width="140px" src="https://i.ytimg.com/vi/wdheRvkIQSM/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wdheRvkIQSM">S1 E7 - The Reverse | Reverse String; Reverse Array; Valid Palindrome | DSA Case File</a><br/>Dec 10, 2026</td></tr></table>
@@ -40,8 +42,6 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 <td><a href="https://www.youtube.com/shorts/8fB-mhdefJI">ये है IIT KGP के ₹9 करोड़ पैकेज का सच 🤯🔥 #iit #placement #reality</a><br/>Dec 7, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/jAScjBP_eZ0"><img width="140px" src="https://i.ytimg.com/vi/jAScjBP_eZ0/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/jAScjBP_eZ0">AI इतना confidently गलत क्यों है?</a><br/>Nov 27, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/yfexOSFb70s"><img width="140px" src="https://i.ytimg.com/vi/yfexOSFb70s/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/yfexOSFb70s">क्या आपके प्रोजेक्ट को सच में AI चाहिए?</a><br/>Nov 25, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ⭐ If a repo helps you learn, star it and open an issue with questions — I read them.
