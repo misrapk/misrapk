@@ -33,7 +33,7 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 ### Latest on YouTube
 
 <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=efZUdep5THo"><img width="140px" src="https://i.ytimg.com/vi/efZUdep5THo/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=efZUdep5THo">Top 7 Technologies to Learn in 2027 🔥 | Complete Roadmap to High-Paying Tech Jobs | LIVE</a><br/>Dec 14, 2026</td></tr></table>
+<td><a href="https://www.youtube.com/watch?v=efZUdep5THo">Top 7 Technologies to Learn in 2027 🔥 | Complete Roadmap to High-Paying Tech Jobs | LIVE</a><br/>Dec 15, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=pJf54JSgIs0"><img width="140px" src="https://i.ytimg.com/vi/pJf54JSgIs0/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pJf54JSgIs0">S1 E8 - The Two-End Investigation | Two Sum II using  Two Pointers | DSA Case file</a><br/>Dec 13, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/TpArg94xTaw"><img width="140px" src="https://i.ytimg.com/vi/TpArg94xTaw/mqdefault.jpg"></a></td>
