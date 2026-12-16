@@ -32,16 +32,16 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 
 ### Latest on YouTube
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=efZUdep5THo"><img width="140px" src="https://i.ytimg.com/vi/efZUdep5THo/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=navQKK-6BEE"><img width="140px" src="https://i.ytimg.com/vi/navQKK-6BEE/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=navQKK-6BEE">3.2 Calculating Training and Validation set Losses | Day 21 of Building LLM From Scratch</a><br/>Dec 16, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=bNac-6ZU2cA"><img width="140px" src="https://i.ytimg.com/vi/bNac-6ZU2cA/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=bNac-6ZU2cA">Best Free articles to read for LLM | 2026</a><br/>Dec 16, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=efZUdep5THo"><img width="140px" src="https://i.ytimg.com/vi/efZUdep5THo/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=efZUdep5THo">Top 7 Technologies to Learn in 2027 🔥 | Complete Roadmap to High-Paying Tech Jobs | LIVE</a><br/>Dec 15, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=pJf54JSgIs0"><img width="140px" src="https://i.ytimg.com/vi/pJf54JSgIs0/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pJf54JSgIs0">S1 E8 - The Two-End Investigation | Two Sum II using  Two Pointers | DSA Case file</a><br/>Dec 13, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/TpArg94xTaw"><img width="140px" src="https://i.ytimg.com/vi/TpArg94xTaw/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/TpArg94xTaw">HOW TO GET 9 CR PACKAGE????</a><br/>Dec 12, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=wdheRvkIQSM"><img width="140px" src="https://i.ytimg.com/vi/wdheRvkIQSM/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wdheRvkIQSM">S1 E7 - The Reverse | Reverse String; Reverse Array; Valid Palindrome | DSA Case File</a><br/>Dec 10, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/8fB-mhdefJI"><img width="140px" src="https://i.ytimg.com/vi/8fB-mhdefJI/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/8fB-mhdefJI">ये है IIT KGP के ₹9 करोड़ पैकेज का सच 🤯🔥 #iit #placement #reality</a><br/>Dec 7, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ⭐ If a repo helps you learn, star it and open an issue with questions — I read them.
