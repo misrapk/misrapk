@@ -32,10 +32,10 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 
 ### Latest on YouTube
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=KVgUedva-EQ"><img width="140px" src="https://i.ytimg.com/vi/KVgUedva-EQ/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=p-DlUZQi6H4"><img width="140px" src="https://i.ytimg.com/vi/p-DlUZQi6H4/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=p-DlUZQi6H4">3.3 Training an LLM  | Day 22 of Building LLM From Scratch</a><br/>Dec 19, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=KVgUedva-EQ"><img width="140px" src="https://i.ytimg.com/vi/KVgUedva-EQ/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KVgUedva-EQ">Best ever unique AI Engineer Roadmap for 2027</a><br/>Dec 18, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=p-DlUZQi6H4"><img width="140px" src="https://i.ytimg.com/vi/p-DlUZQi6H4/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=p-DlUZQi6H4">3.3 Training an LLM  | Day 22 of Building LLM From Scratch</a><br/>Dec 18, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=navQKK-6BEE"><img width="140px" src="https://i.ytimg.com/vi/navQKK-6BEE/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=navQKK-6BEE">3.2 Calculating Training and Validation set Losses | Day 21 of Building LLM From Scratch</a><br/>Dec 18, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=bNac-6ZU2cA"><img width="140px" src="https://i.ytimg.com/vi/bNac-6ZU2cA/mqdefault.jpg"></a></td>
