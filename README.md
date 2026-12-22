@@ -33,7 +33,7 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 ### Latest on YouTube
 
 <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=qjee68fluqc"><img width="140px" src="https://i.ytimg.com/vi/qjee68fluqc/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=qjee68fluqc">3.4 Text Sampling while Training LLM | Day 23 of Building LLM From Scratch</a><br/>Dec 21, 2026</td></tr></table>
+<td><a href="https://www.youtube.com/watch?v=qjee68fluqc">3.4 Text Sampling while Training LLM | Day 23 of Building LLM From Scratch</a><br/>Dec 22, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/GI_mfgZO_gY"><img width="140px" src="https://i.ytimg.com/vi/GI_mfgZO_gY/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/GI_mfgZO_gY">Working Professionals के लिए स्टडी रूटीन</a><br/>Dec 20, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=B8enAsqGvOY"><img width="140px" src="https://i.ytimg.com/vi/B8enAsqGvOY/mqdefault.jpg"></a></td>
