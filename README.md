@@ -32,7 +32,9 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 
 ### Latest on YouTube
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=qjee68fluqc"><img width="140px" src="https://i.ytimg.com/vi/qjee68fluqc/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=4nwETAiZB-M"><img width="140px" src="https://i.ytimg.com/vi/4nwETAiZB-M/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=4nwETAiZB-M">3.5 How to use pretrained OpenAI Model | Day 24 of Building LLM From Scratch</a><br/>Dec 23, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=qjee68fluqc"><img width="140px" src="https://i.ytimg.com/vi/qjee68fluqc/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=qjee68fluqc">3.4 Text Sampling while Training LLM | Day 23 of Building LLM From Scratch</a><br/>Dec 22, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/GI_mfgZO_gY"><img width="140px" src="https://i.ytimg.com/vi/GI_mfgZO_gY/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/GI_mfgZO_gY">Working Professionals के लिए स्टडी रूटीन</a><br/>Dec 20, 2026</td></tr></table>
@@ -40,8 +42,6 @@ I teach **Machine Learning, Data Science, and GenAI in Hindi** — and I ship th
 <td><a href="https://www.youtube.com/watch?v=B8enAsqGvOY">Best GENAI Engineer Roadmap for 2027</a><br/>Dec 20, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=p-DlUZQi6H4"><img width="140px" src="https://i.ytimg.com/vi/p-DlUZQi6H4/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=p-DlUZQi6H4">3.3 Training an LLM  | Day 22 of Building LLM From Scratch</a><br/>Dec 19, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=KVgUedva-EQ"><img width="140px" src="https://i.ytimg.com/vi/KVgUedva-EQ/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=KVgUedva-EQ">Best ever unique AI Engineer Roadmap for 2027</a><br/>Dec 18, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ⭐ If a repo helps you learn, star it and open an issue with questions — I read them.
